@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Student Survey Form</title>
+</head>
+
+<body>
+    <header>
+        <h1>Student Feedback Survey</h1>
+        <p>Help us improve our teaching and campus experience</p>
+    </header>
+    <div class="container">
+        <h2>Survey Form</h2>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" placeholder="Enter your age" min="10" max="100">
+
+            <label for="grade">Class/Year:</label>
+            <select id="grade" name="grade" required>
+                <option value="" disabled selected>Select your class/year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+                <option>Postgraduate</option>
+            </select>
+
+            <label>Gender:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="Male"> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+                <label><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+
+            <label>Which subjects do you enjoy the most? (Select all that apply)</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="subjects" value="Math"> Math</label>
+                <label><input type="checkbox" name="subjects" value="Science"> Science</label>
+                <label><input type="checkbox" name="subjects" value="English"> English</label>
+                <label><input type="checkbox" name="subjects" value="History"> History</label>
+                <label><input type="checkbox" name="subjects" value="Computer Science"> Computer Science</label>
+            </div>
+
+            <label>How satisfied are you with your overall learning experience?</label>
+            <div class="radio-group">
+                <label><input type="radio" name="satisfaction" value="Very Satisfied"> Very Satisfied</label>
+                <label><input type="radio" name="satisfaction" value="Satisfied"> Satisfied</label>
+                <label><input type="radio" name="satisfaction" value="Neutral"> Neutral</label>
+                <label><input type="radio" name="satisfaction" value="Dissatisfied"> Dissatisfied</label>
+            </div>
+
+            <label for="feedback">Any suggestions to improve teaching or facilities?</label>
+            <textarea id="feedback" name="feedback" rows="5" placeholder="Write your comments here..."></textarea>
+
+            <button type="submit">Submit Survey</button>
+        </form>
+    </div>
+
+    <footer>
+        Thank you for sharing your valuable feedback! &copy; 2025
+    </footer>
+
+</body>
+
+</html>
